@@ -362,6 +362,21 @@ const portfolioVideos = [
   },
   {
     id: 8,
+    category: "mm2",
+    site: "MMOEXP",
+    siteUrl: "https://www.mmoexp.com/",
+    status: "confirmed",
+    badge: "Items & Currency MM2",
+    badge_en: "Items & Currency MM2",
+    title: "Cómo comprar Raygun y Godlys de MM2 con código Chrix en MMOEXP",
+    title_en: "How to buy MM2 Raygun & Godlys with code Chrix on MMOEXP",
+    format: "TikTok 9:16",
+    logoSrc: "assets/brands/mmoexp-icon.png",
+    driveLink: "",
+    videoSrc: "assets/videos/mmoexp.mp4"
+  },
+  {
+    id: 9,
     isPendingCard: true,
     category: "all",
     site: "Collabs pendientes",
