@@ -422,6 +422,19 @@ const portfolioVideos = [
         badgeClass: "bg-amber-50 text-amber-800 border border-amber-200",
         badgeDot: "bg-amber-500",
         logoSrc: "assets/brands/tipsy-square-logo.svg"
+      },
+      {
+        name: "MM2 SHOP VE",
+        url: "https://mm2shopve.com/",
+        tag: "Armas & Godlys MM2 Venezuela",
+        tag_en: "MM2 Weapons & Godlys Venezuela",
+        desc: "Tienda y venta de armas Godlys, Ancients y Sets de Murder Mystery 2 con entrega rápida.",
+        desc_en: "Murder Mystery 2 Godlys, Ancients and Sets store with fast trade delivery.",
+        badge: "En producción",
+        badge_en: "In production",
+        badgeClass: "bg-emerald-50 text-emerald-800 border border-emerald-200",
+        badgeDot: "bg-emerald-500",
+        logoSrc: "assets/brands/mm2shopve-logo.png"
       }
     ]
   }
